@@ -822,3 +822,13 @@ img.lazy-loaded.loaded {
 .catalog-card h3{font-size:16px;margin:0 0 12px;line-height:1.45;}
 .catalog-card-links{display:flex;flex-direction:column;gap:6px;}
 .catalog-card-links a{font-size:14px;}
+
+/* GEO Key Specs at a Glance — semantic dl/dt/dd fact block, static HTML (2026-12-02) */
+.geo-facts{background:#0f2742;border:1px solid #1a2e4a;border-radius:12px;padding:26px 28px;margin:34px 0 8px}
+.geo-facts h2{color:#f8fafc;font-size:19px;margin-bottom:4px}
+.geo-facts .sub{font-size:13px;color:#64748b;margin-bottom:18px}
+.geo-facts dl{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 32px;margin:0}
+.geo-facts dt{color:#9ecbff;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.4px;margin-bottom:3px}
+.geo-facts dd{color:#f8fafc;font-size:15px;font-weight:600}
+.geo-facts dd small{display:block;color:#94a3b8;font-weight:400;font-size:13px;margin-top:2px}
+@media(max-width:760px){.geo-facts{padding:20px 18px}.geo-facts dl{grid-template-columns:1fr}}
